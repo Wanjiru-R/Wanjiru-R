@@ -22,16 +22,6 @@
 <img src="https://devicon-website.vercel.app/api/git/plain.svg" width="40"></img>
 
 
-## `$ git log --stats` 📊
-
-<div align="center">
-
-<p align="center">
- <a href="https://github.com/Wanjiru-R">
-  <img width="49%" src="https://github-readme-stats-sigma-five.vercel.app/api?username=Wanjiru-R&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&title_color=00ff87&icon_color=00d9ff&text_color=c9d1d9&border_radius=10&count_private=true&include_all_commits=true" alt="GitHub Stats" />
-</a>
-<a href="https://github.com/Wanjiru-R">
-  <img width="49%" src="https://github-readme-streak-stats-eight.vercel.app/?user=Wanjiru-R&theme=radical&hide_border=true&background=0d1117&ring=00ff87&fire=00d9ff&currStreakLabel=00ff87&border_radius=10" alt="GitHub Streak" />
 
 <table>
 <tr>
@@ -59,8 +49,6 @@
 
 
 <br/>
-
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Wanjiru-R&theme=react-dark&bg_color=0d1117&color=00D4FF&line=00D4FF&point=FF6B35&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
 ---
 ##  ./snake--contributions`
