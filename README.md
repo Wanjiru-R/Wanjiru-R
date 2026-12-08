@@ -56,6 +56,7 @@
 <p align="centre">
 <img src="assets/IMG_20261208_200755.jpg" width="50%"/>
 </p>
+<!-- <div align="center"><a href="https://github.com/Wanjiru-R/github-profile-3d-contrib"><img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D GitHub contribution calendar"/></a></div> -->
 
 
 </div>
