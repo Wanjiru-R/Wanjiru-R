@@ -1,7 +1,9 @@
  
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=600&lines=Risper+Wanjiru+%7C+software+engineer;+backend+developer+%7C;+%2F+Devops%7C;Solving+real+world+problems+%F0+%9F%8C%8D;cloud+%7C+Gitops+%7C;+Meru+University+kenya+%7c)](https://git.io/typing-svg)
 
-
+<p align="centre">
+<img src="assets/IMG_20261208_200755.jpg" width="50%"/>
+</p>
  
 
 
