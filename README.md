@@ -24,27 +24,8 @@
 <img src="https://devicon-website.vercel.app/api/git/plain.svg" width="40"></img>
 
 
-  
-<!-- <table>
-<tr>
-<td width="33%">
 
 
-<td width="33%">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Wanjiru-R&theme=transparent" />
-
-</td>
-<td width="33%">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Wanjiru-R&theme=transparent&utc_offset=5.5" />
-
-</td>
-</tr>
-</table> -->
-</p>
-
-</div>
 
 <!-- <div align="center"><a href="https://github.com/Wanjiru-R/github-profile-3d-contrib"><img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D GitHub contribution calendar"/></a></div> -->
 <div>
