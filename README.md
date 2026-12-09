@@ -26,14 +26,11 @@
 
 
 
-<table>
+<!-- <table>
 <tr>
 <td width="33%">
 
-<img src="https:
- //github-readme-stats-fast.vercel.app/api/top-langs/?username=Wanjiru-Rlayout=donut&theme=transparent&hide_border=true&langs_count=8&border_radius=20&title_color=00FF41&text_color=C9D1D9&bg_color=00000000" height="200" />
 
-</td>
 <td width="33%">
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Wanjiru-R&theme=transparent" />
@@ -45,25 +42,40 @@
 
 </td>
 </tr>
-</table>
+</table> -->
 </p>
 
 </div>
 
 
-<br/>
+
 
 <p align="centre">
-<img src="assets/IMG_20261208_200755.jpg" width="50%"/>
+<img src="assets/IMG_20261208_200755.jpg" width="30%"/>
 </p>
-<!-- <div align="center"><a href="https://github.com/Wanjiru-R/github-profile-3d-contrib"><img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D GitHub contribution calendar"/></a></div> -->
 
-<!-- <h2>📈 Contribution Activity</h2> <div align="center"> <picture> <source media="(prefers-color-scheme: dark)" srcset="./streak/streak-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="./streak/streak-light.svg" /> <img alt="Contribution streak" src="./streak/streak-dark.svg" width="100%" /> </picture> -->
+
+<img align="right" alt="GIF" src="./t8t7JCqEVO.gif" width="360px" margin-left="15px"/>
+
+<!-- <div align="center"><a href="https://github.com/Wanjiru-R/github-profile-3d-contrib"><img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D GitHub contribution calendar"/></a></div> -->
+<p align="right">
+  <img src="https://streak-stats.demolab.com/?user=Wanjiru-R&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+</p>
 
 <br/><br/>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Wanjiru-R&theme=tokyonight" alt="GitHub profile details and contribution activity" />
+</p>
 </div>
 
-###
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Wanjiru-R&theme=tokyonight" alt="Repositories per language" width="49%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Wanjiru-R&theme=tokyonight" alt="Most-used languages by commits" width="49%" />
+</p>
+
+<p align="center">
+  <img src="https://github-trophies.vercel.app/?username=Wanjiru-R&theme=onedark&column=6&margin-w=12&margin-h=12&no-bg=true&no-frame=true" alt="GitHub trophies" />
+</p>
 
 </p> 
 📫 <br>
