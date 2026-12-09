@@ -58,7 +58,9 @@
 </p>
 <!-- <div align="center"><a href="https://github.com/Wanjiru-R/github-profile-3d-contrib"><img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D GitHub contribution calendar"/></a></div> -->
 
+<!-- <h2>📈 Contribution Activity</h2> <div align="center"> <picture> <source media="(prefers-color-scheme: dark)" srcset="./streak/streak-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="./streak/streak-light.svg" /> <img alt="Contribution streak" src="./streak/streak-dark.svg" width="100%" /> </picture> -->
 
+<br/><br/>
 </div>
 
 ###
