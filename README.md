@@ -5,10 +5,9 @@
 
 <img src="./assets/hero.svg" width="100%" alt="Risper wanjiru — Cloud, DevOps, python"/>
 
-<br/> 
 
 
-- 
+- <br/>
   tech stack
 <p align="left">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="40"/>
@@ -25,7 +24,7 @@
 <img src="https://devicon-website.vercel.app/api/git/plain.svg" width="40"></img>
 
 
-
+  
 <!-- <table>
 <tr>
 <td width="33%">
@@ -47,39 +46,15 @@
 
 </div>
 
-
-
-<img align="right" alt="GIF" src="./t8t7JCqEVO.gif" width="360px" margin-left="15px"/>
-
-* 💼 **Role:** Software Engineer, Devops
-* 🎓 **Education:** Bachelor's degree in Computer Science
-* 🛠️ **Go-to tools:**  Django, React, Python, AWS, Dart
-* 🏗️ **What I build:** scalable systems
-* 🎯 **Focus:** scalable, high-throughput system design
-* 🚢 **Delivery:** guiding projects from the first idea through to production release
-* ⚡ **Performance:** tuning speed and user experience
-* 🔭 **Curiosity:** picking up new technologies as fast as the field changes
-
-***
-
-<p align="left">
-<img src="assets/IMG_20261208_200755.jpg" width="30%"/>
-</p>
-
-
-
-
-
-<br>
-<br/>
 <!-- <div align="center"><a href="https://github.com/Wanjiru-R/github-profile-3d-contrib"><img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D GitHub contribution calendar"/></a></div> -->
+<div>
 <p align="centre">
-  <img src="https://streak-stats.demolab.com/?user=Wanjiru-R&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+  <img src="https://streak-stats.demolab.com/?user=Wanjiru-R&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" width="100%" />
 </p>
 
 <br/><br/>
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Wanjiru-R&theme=tokyonight" alt="GitHub profile details and contribution activity" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Wanjiru-R&theme=tokyonight" alt="GitHub profile details and contribution activity" width="100%" />
 </p>
 </div>
 
@@ -87,7 +62,14 @@
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Wanjiru-R&theme=tokyonight" alt="Repositories per language" width="49%" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Wanjiru-R&theme=tokyonight" alt="Most-used languages by commits" width="49%" />
 </p>
+<br/> 
 
+ <p align="left">
+<img src="assets/IMG_20261208_200755.jpg" width="30%"/>
+</p> 
+<p align="right">
+<img align="right" alt="GIF" src="./t8t7JCqEVO.gif" width="360px" margin-left="15px"/>
+</p>
 <p align="center">
   <img src="https://github-trophies.vercel.app/?username=Wanjiru-R&theme=onedark&column=6&margin-w=12&margin-h=12&no-bg=true&no-frame=true" alt="GitHub trophies" />
 </p>
