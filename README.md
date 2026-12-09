@@ -49,16 +49,31 @@
 
 
 
+<img align="right" alt="GIF" src="./t8t7JCqEVO.gif" width="360px" margin-left="15px"/>
 
-<p align="centre">
+* 💼 **Role:** Software Engineer, Devops
+* 🎓 **Education:** Bachelor's degree in Computer Science
+* 🛠️ **Go-to tools:**  Django, React, Python, AWS, Dart
+* 🏗️ **What I build:** scalable systems
+* 🎯 **Focus:** scalable, high-throughput system design
+* 🚢 **Delivery:** guiding projects from the first idea through to production release
+* ⚡ **Performance:** tuning speed and user experience
+* 🔭 **Curiosity:** picking up new technologies as fast as the field changes
+
+***
+
+<p align="left">
 <img src="assets/IMG_20261208_200755.jpg" width="30%"/>
 </p>
 
 
-<img align="right" alt="GIF" src="./t8t7JCqEVO.gif" width="360px" margin-left="15px"/>
 
+
+
+<br>
+<br/>
 <!-- <div align="center"><a href="https://github.com/Wanjiru-R/github-profile-3d-contrib"><img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D GitHub contribution calendar"/></a></div> -->
-<p align="right">
+<p align="centre">
   <img src="https://streak-stats.demolab.com/?user=Wanjiru-R&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 </p>
 
@@ -78,7 +93,4 @@
 </p>
 
 </p> 
-📫 <br>
-Email:<br>
-<a href="#">Wrisper242@gmail.com</a>
- 
+  <img align="left" alt="GIF" src="./200w.webp" width="50px"/>
