@@ -54,7 +54,7 @@
   <img src="https://github-trophies.vercel.app/?username=Wanjiru-R&theme=onedark&column=6&margin-w=12&margin-h=12&no-bg=true&no-frame=true" alt="GitHub trophies" />
 </p>
 
-</p> 
+
 <p align="left">
   <img align="left" alt="GIF" src="https://github.com/Wanjiru-R/Wanjiru-R/blob/main/200w.webp?raw=true" width="100px"/>
 </p>
