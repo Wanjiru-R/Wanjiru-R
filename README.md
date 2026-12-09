@@ -64,12 +64,11 @@
 </p>
 <br/> 
 
- <p align="left">
-<img src="assets/IMG_20261208_200755.jpg" width="30%"/>
-</p> 
-<p align="right">
-<img align="right" alt="GIF" src="./t8t7JCqEVO.gif" width="360px" margin-left="15px"/>
+ <p align="centre">
+<img src="assets/IMG_20261208_200755.jpg" width="49%"/>
+<img align="right" alt="GIF" src="https://github.com/Wanjiru-R/Wanjiru-R/blob/main/t8t7JCqEVO.gif?raw=true" width="49%"/>
 </p>
+</div>
 <p align="center">
   <img src="https://github-trophies.vercel.app/?username=Wanjiru-R&theme=onedark&column=6&margin-w=12&margin-h=12&no-bg=true&no-frame=true" alt="GitHub trophies" />
 </p>
