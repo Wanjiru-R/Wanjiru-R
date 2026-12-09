@@ -93,4 +93,9 @@
 </p>
 
 </p> 
-  <img align="left" alt="GIF" src="./200w.webp" width="50px"/>
+<p align="left">
+  <img align="left" alt="GIF" src="https://github.com/Wanjiru-R/Wanjiru-R/blob/main/200w.webp?raw=true" width="100px"/>
+</p>
+<p align="right">
+  <img align="right" alt="GIF" src="https://github.com/Wanjiru-R/Wanjiru-R/blob/main/200w.webp?raw=true" width="100px"/>
+</p>
