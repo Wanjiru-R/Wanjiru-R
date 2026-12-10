@@ -54,7 +54,7 @@
   <img src="https://github-trophies.vercel.app/?username=Wanjiru-R&theme=onedark&column=6&margin-w=12&margin-h=12&no-bg=true&no-frame=true" alt="GitHub trophies" />
 </p>
 <h2>🌱 Learning Journey</h2> 
-<div align="center"><img src="./learning-journey.svg" width="100%" alt="Learning roadmap: Cloud, Data,  DevOps, python and app development " /></div>
+<div align="center"><img src="./learning-journey.svg" width="100%" alt="Learning roadmap: Cloud, Data,  DevOps, python, SWE and app development " /></div>
 
 
 <p align="left">
