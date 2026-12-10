@@ -8,21 +8,23 @@
 
 
 - <br/>
-  tech stack
+<h2>tech stack</h2> 
+<div align="center"><img src="./stack.svg" width="100%" alt="" /></div>
+<!--  tech stack
 <p align="left">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="40"/>
 <img src="https://devicon-website.vercel.app/api/html5/original.svg" width="40"></img>
 <img src="https://devicon-website.vercel.app/api/css3/original.svg" width="40"></img>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" width="40" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="40" />
-
+<!--
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" width="40"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuresqldatabase/azuresqldatabase-original.svg" width="40"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-plain.svg" width="40"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-plain.svg"  width="40"/>
 <img src="https://devicon-website.vercel.app/api/figma/original.svg" width="40"></img>
 <img src="https://devicon-website.vercel.app/api/git/plain.svg" width="40"></img>
-
+-->
 
 
 
