@@ -10,6 +10,8 @@
 - <br/>
 <h2>tech stack</h2> 
 <div align="center"><img src="./stack.svg" width="100%" alt="" /></div>
+<h2><div align="center"><img src="./roles.svg" width="100%" alt=""></div></h2>
+
 <!--  tech stack
 <p align="left">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="40"/>
@@ -52,12 +54,10 @@
 <img align="right" alt="GIF" src="https://github.com/Wanjiru-R/Wanjiru-R/blob/main/t8t7JCqEVO.gif?raw=true" width="49%"/>
 </p>
 </div>
-<p align="center">
-  <img src="https://github-trophies.vercel.app/?username=Wanjiru-R&theme=onedark&column=6&margin-w=12&margin-h=12&no-bg=true&no-frame=true" alt="GitHub trophies" />
-</p>
+<h2><div align="center"><img src="./contributions.svg" width="100%" alt=""></div></h2>
 <h2>🌱 Learning Journey</h2> 
 <div align="center"><img src="./learning-journey.svg" width="100%" alt="Learning roadmap: Cloud, Data,  DevOps, python, SWE and app development " /></div>
-
+<h2><div align="center"><img src="./coding-girl.svg" width="100%" alt=""></div></h2>
 
 <p align="left">
   <img align="left" alt="GIF" src="https://github.com/Wanjiru-R/Wanjiru-R/blob/main/200w.webp?raw=true" width="100px"/>
