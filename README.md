@@ -54,9 +54,9 @@
 <img align="right" alt="GIF" src="https://github.com/Wanjiru-R/Wanjiru-R/blob/main/t8t7JCqEVO.gif?raw=true" width="49%"/>
 </p>
 </div>
-<h2><div align="center"><img src="./contributions.svg" width="100%" alt=""></div></h2>
+<!-- <h2><div align="center"><img src="./contributions.svg" width="100%" alt=""></div></h2>
 <h2>🌱 Learning Journey</h2> 
-<div align="center"><img src="./learning-journey.svg" width="100%" alt="Learning roadmap: Cloud, Data,  DevOps, python, SWE and app development " /></div>
+<div align="center"><img src="./learning-journey.svg" width="100%" alt="Learning roadmap: Cloud, Data,  DevOps, python, SWE and app development " /></div> -->
 <h2><div align="center"><img src="./coding-girl.svg" width="100%" alt=""></div></h2>
 
 <p align="left">
