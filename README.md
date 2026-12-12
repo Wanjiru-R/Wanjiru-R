@@ -31,7 +31,7 @@
 
 
 
-<!-- <div align="center"><a href="https://github.com/Wanjiru-R/github-profile-3d-contrib"><img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D GitHub contribution calendar"/></a></div> -->
+<div align="center"><a href="https://github.com/Wanjiru-R/github-profile-3d-contrib"><img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D GitHub contribution calendar"/></a></div> 
 <div>
 <p align="centre">
   <img src="https://streak-stats.demolab.com/?user=Wanjiru-R&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" width="100%" />
